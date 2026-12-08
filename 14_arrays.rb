@@ -1,0 +1,18 @@
+ #Arrays
+
+=begin
+Two ways you can create arrays
+- via class => Array.new
+- via literal => []
+=end
+
+puts "\n"
+
+array_1 = [0, 1.0, "Two", false] #Literal array
+puts array_1
+
+array_2 = Array.new(5, "subscribe") # class Array
+puts array_2
+
+puts array_1.size
+puts array_1.length
