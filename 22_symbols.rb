@@ -5,3 +5,12 @@ symbols are like strings, except they are code
 - immutable (cannot be changed)
 - unique (each symbol is only stored once)
 =end
+
+
+actors = {
+    :tom_cruise => "mission Impossible",
+    :rock => "red Notice",
+    :dev_patel => "hotel Mumbai"
+}
+
+puts actors
