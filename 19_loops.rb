@@ -17,3 +17,7 @@ end
 for index in 0...5
     print "#{index} "
 end
+
+5.times do |index|
+    print "#{index} "
+end
