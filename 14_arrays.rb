@@ -16,3 +16,8 @@ puts array_2
 
 puts array_1.size
 puts array_1.length
+
+puts array_1[0]
+puts array_1[1]
+puts array_1[2]
+puts array_1[-2]
