@@ -18,4 +18,4 @@ puts actors
 puts "\n\nstrings ids change\n"
 puts "hello".object_id
 puts "hello".object_id
-puts "hello".object_id
+puts "hello".object_id# Ruby Symbols Examples
