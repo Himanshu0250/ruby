@@ -57,3 +57,36 @@ end
 splat_arguments(1)
 splat_arguments(1, 2)
 splat_arguments(1, 2, 3)
+
+
+puts "\n\nSplat operator start"
+
+def splat_arguments_start(first_arg, *args)
+    puts first_arg
+    if args.count == 1
+        puts "1 arguments"
+    elsif args.count == 2
+        puts "2 arguments"
+    end
+end
+
+splat_arguments_start("first", "1 arguments", "2 arguments")
+
+
+
+puts "\nSplat operator start with end"
+
+def splat_arguments_start_with_end(first_arg, *args, last_arg)
+    puts first_arg
+    if args.count == 1
+        puts "1 arguments"
+    elsif args.count == 2
+        puts "2 arguments"
+        elsif args.count == 3
+        puts "3 arguments"
+    end
+    puts last_arg
+end
+
+splat_arguments_start_with_end("first", "1 arguments", "2 arguments", "3 arguments", "last argument")
+
