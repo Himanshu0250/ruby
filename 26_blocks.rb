@@ -18,3 +18,22 @@ end
 #using curly braces {} blocks, used normally for single-line code
 1.times { puts "I'm {} block" }
 
+puts "WITH ARGUMENTS"
+
+[1,2,3,4,5].each do |index|
+    puts index
+end
+
+[1,2,3,4,5].each { |number| puts "#{number} was passed to the block" }
+
+puts "RETURN VALUES"
+
+result = [1, 2, 3, 4, 5].select {|number| number.odd? }
+print result # [1, 2, 3]
+
+result = [1 ,2 ,3 ,4, 5]
+number.odd?
+end
+
+print result #[1,3,5]
+puts "\n\n"
