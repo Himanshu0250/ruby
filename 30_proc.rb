@@ -18,3 +18,12 @@ number_2 = [10,11,12,13,14,15,16,17,18]
 
 even_numbers_1 = number_1.select(&is_even)
 even_numbers_2 = number_2.select(&is_even)
+
+
+puts "even number: #{even_numbers_1}"
+puts "even number: #{even_numbers_2}"
+
+cube = Proc.new { |x| x ** 3}
+print [1,2,3].collect!(&cube)
+puts "\n"
+print [4,5,6].map!(&cube)
