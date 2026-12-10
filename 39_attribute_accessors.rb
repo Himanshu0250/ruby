@@ -23,3 +23,6 @@ person = Person.new("Himanshu" , 20, "engineer")
 puts person.name
 
 person.age = 21
+puts person.profession
+person.profession = "software developer"
+puts person.profession
