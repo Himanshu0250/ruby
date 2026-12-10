@@ -9,7 +9,7 @@ module Action
         puts "I jumped forward #{@distance} feet"
     end
 
-    class Rabbit < Animal
+    class Rabbit
     include Action
     attr_reader :name
     def initialize(name)
@@ -19,4 +19,3 @@ end
 
 peter = Rabbit.new("peter")
 peter.jump
-puts peter.speak
