@@ -12,4 +12,4 @@ height = 5.9
 
 puts "My name is #{name}"
 puts "My age is #{age}"
-puts "My height is #{height}"
+puts "My height is #{height}" # it doesn't work in single quotes

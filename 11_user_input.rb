@@ -21,5 +21,5 @@ a = gets.chomp
 
 puts "enter second number"
 b = gets.chomp
-puts a + b
-puts a.to_i + b.to_i
+puts a + b # string concatenation
+puts a.to_i + b.to_i # integer addition

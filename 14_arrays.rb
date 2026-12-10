@@ -21,3 +21,9 @@ puts array_1[0]
 puts array_1[1]
 puts array_1[2]
 puts array_1[-2]
+
+puts array_1[1, 2] # range [start, number_of_elements]
+
+puts array_1[1..3] # range [start..end] including last element
+
+puts array_1[1...3] # [start_index, end_index) excluding last element
